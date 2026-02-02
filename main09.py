@@ -22,7 +22,7 @@ def add_user(user:dict):
         
 def read_file():
     
-    with open("Input/test.json") as f:
+    with open("students.json") as f:
         content = f.read()
         
         if content :
@@ -33,7 +33,7 @@ def read_file():
         
 def write_file(users:list[dict]):
     
-    with open("student.json","w") as f:
+    with open("students.json","w") as f:
         json.dump(users, f, indent=2)
 
 def main():
